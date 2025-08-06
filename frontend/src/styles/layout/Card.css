@@ -1,0 +1,55 @@
+.card-box {
+  display: block;
+  background-color: white;
+  border-radius: 0.75rem;
+  border: 1px solid var(--color-shadow);
+  padding: 1.5rem;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 1px 2px var(--color-shadow);
+  transition: all 0.2s ease-in-out;
+}
+
+.card-box:hover {
+  background-color: var(--color-green-light);
+  border-color: var(--color-border-green);
+  box-shadow: 0 4px 10px var(--color-border-gray);
+  transform: translateY(-2px);
+}
+
+.card-icon {
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  filter: none;
+}
+
+.card-box:hover .card-icon {
+  filter: brightness(0) saturate(100%) invert(32%) sepia(42%) saturate(776%) hue-rotate(132deg) brightness(92%) contrast(90%);
+}
+
+.card-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.card-description {
+  font-size: 1rem;
+  color: var(--color-text-gray);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.card-box:hover .card-description {
+  color: var(--color-green);
+}
+
+.card-box:hover .card-title {
+  color: var(--letras-nav-oscuro);
+}

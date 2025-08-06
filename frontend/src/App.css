@@ -1,0 +1,333 @@
+:root {
+  /* Colores de fondo */
+  --bg-gris: #f3f4f6;
+  /* Gris claro */
+  --bg-gris-claro: #f9fafb;
+  /* Gris más claro */
+
+  /* Colores de la navbar */
+  --letras-nav: #374151;
+  --letras-nav-oscuro: #0B4F4F;
+
+  /* Colores borde */
+  --color-border-gray: #e5e7eb;
+  --color-shadow: rgba(0, 0, 0, 0.05);
+
+  /* Colores verde hoover */
+  --color-green-light: #F2FFFD;
+  --color-border-green: #7FB5B2;
+  --color-green: #11756D;
+
+  /* Colores texto */
+  --color-text-gray: #6b7280;
+  /* Descripción */
+  --color-text-main: #111827;
+  /* Títulos */
+  --color-text: #1f1f1f;
+  /* Texto */
+  --color-title-container: #374151;
+  /* Título del contenedor */
+
+  --color-primary: #00a9a3;
+  --color-primary-hover: #008f8a;
+
+  --btn-gris: #e5e7eb;
+  --btn-principal: #00a9a3;
+
+  --background-modal: rgba(30, 30, 30, 0.5);
+
+  --plan-comun: #9DCBFF;
+  --border-plan: #6FA8E3;
+  --innovacion: #C8E985;
+  --border-innovacion: #9DC950;
+  --diinf: #E89B5A;
+  --border-diinf: #BF6B2F;
+  --obras-civiles: #C9B3F5;
+  --border-obras-civiles: #A180E2;
+  --minas: #F5A3C3;
+  --border-minas: #E2759F;
+  --metalurgia: #F7AFA2;
+  --border-metalurgia: #D97B6F;
+  --mecanica: #96D8F2;
+  --border-mecanica: #63B7DA;
+  --industrial: #FBEA8B;
+  --border-industrial: #D6C351;
+  --geoespacial: #8B5FBF;
+  --border-geoespacial: #6A3D99;
+  --electrica: #4C6FBF;
+  --border-electrica: #2F4F99;
+  --multidisciplinario: #D6B54A;
+  --border-multidisciplinario: #B3922F;
+  --quimica: #C2D1F7;
+  --quimica-border: #91A9DD;
+  --otro: #F7BE88;
+  --border-otro: #E99350;
+}
+
+/* Inicio */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-gris-claro);
+  padding: 1rem;
+}
+
+.app-inner {
+  background-color: white;
+  border: 1px solid var(--color-border-gray);
+  padding: 2.5rem 3rem;
+  border-radius: 0.75rem;
+  width: 100%;
+  max-width: 72rem;
+  box-shadow: 0 10px 15px -3px var(--color-shadow);
+  text-align: center;
+}
+
+.app-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+  margin-bottom: 1rem;
+}
+
+.app-subtitle {
+  color: var(--color-text-gray);
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.card-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Botones */
+.btn-guardar {
+  background-color: var(--btn-principal);
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-cancelar {
+  background-color: var(--btn-gris);
+  color: #111;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-guardar:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.btn-cancelar:hover {
+  background-color: #d2d3d7; 
+}
+
+/* Containers planificador */
+/* Container principal página */
+.planificador-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-gris);
+}
+
+/*Container con sidebar */
+.planificador-body {
+  display: flex;
+  flex: 1;
+  position: relative;
+}
+
+/* Container contenido */
+.planificador-main {
+  flex: 1;
+  padding: 1.45rem 4rem;
+  background-color: var(--bg-gris);
+  transition: all 0.3s ease;
+  overflow-x: hidden;
+}
+
+.sidebar-open {
+  margin-left: 16rem;
+}
+
+.sidebar-closed {
+  margin-left: 0;
+}
+
+/* Container */
+.card-planificador {
+  background-color: white;
+  padding: 2rem 2.5rem;
+  border: 1px solid var(--color-border-gray);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 4px var(--color-shadow);
+  margin-bottom: 2rem;
+  box-sizing: border-box;
+}
+
+/* Titulos */
+.planificador-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-title-container);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Leyenda */
+.leyenda-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.leyenda-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: #333;
+}
+
+.cuadro {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 4px;
+  border: 1px solid #999;
+}
+
+/* Colores */
+.innovacion {
+  background-color: var(--innovacion);
+  border: 1px solid var(--border-innovacion);
+}
+
+.plan-comun {
+  background-color: var(--plan-comun);
+  border: 1px solid var(--border-plan);
+}
+
+.diinf {
+  background-color: var(--diinf);
+  border: 1px solid var(--border-diinf);
+}
+
+.asignatura.obras-civiles {
+  background-color: var(--obras-civiles);
+  border: 1px solid var(--border-obras-civiles);
+}
+
+.asignatura.minas {
+  background-color: var(--minas);
+  border: 1px solid var(--border-minas);
+}
+
+.asignatura.metalurgia {
+  background-color: var(--metalurgia);
+  border: 1px solid var(--border-metalurgia);
+}
+
+.asignatura.mecanica {
+  background-color: var(--mecanica);
+  border: 1px solid var(--border-mecanica);
+}
+
+.asignatura.industrial {
+  background-color: var(--industrial);
+  border: 1px solid var(--border-industrial);
+}
+
+.asignatura.geoespacial {
+  background-color: var(--geoespacial);
+  border: 1px solid var(--border-geoespacial);
+}
+
+.asignatura.electrica {
+  background-color: var(--electrica);
+  border: 1px solid var(--border-electrica);
+}
+
+.asignatura.multidisciplinario {
+  background-color: var(--multidisciplinario);
+  border: 1px solid var(--border-multidisciplinario);
+}
+
+.asignatura.otro {
+  background-color: var(--otro);
+  border: 1px solid var(--border-otro);
+}
+
+.obras-civiles {
+  background-color: var(--obras-civiles);
+  border-color: var(--border-obras-civiles);
+}
+
+.minas {
+  background-color: var(--minas);
+  border-color: var(--border-minas);
+}
+
+.metalurgia {
+  background-color: var(--metalurgia);
+  border-color: var(--border-metalurgia);
+}
+
+.mecanica {
+  background-color: var(--mecanica);
+  border-color: var(--border-mecanica);
+}
+
+.industrial {
+  background-color: var(--industrial);
+  border-color: var(--border-industrial);
+}
+
+.geoespacial {
+  background-color: var(--geoespacial);
+  border-color: var(--border-geoespacial);
+}
+
+.electrica {
+  background-color: var(--electrica);
+  border-color: var(--border-electrica);
+}
+
+.multidisciplinario {
+  background-color: var(--multidisciplinario);
+  border-color: var(--border-multidisciplinario);
+}
+
+.otro {
+  background-color: var(--otro);
+  border-color: var(--border-otro);
+}
+
+.quimica {
+  background-color: var(--quimica);
+  border-color: var(--quimica-border);
+}
+
+.asignatura.quimica {
+  background-color: var(--quimica);
+  border: 1px solid var(--quimica-border);
+}

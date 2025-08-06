@@ -1,0 +1,80 @@
+.info-detallada {
+  margin-top: 8px;
+  border-top: 1px solid #00000033;
+  padding-top: 6px;
+  font-size: 0.88rem;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.linea-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+.icono {
+  font-size: 1rem;
+}
+
+.asignatura {
+  min-height: 140px;
+  transition: min-height 0.3s ease;
+}
+
+.asignatura-expandida {
+  min-height: 250px; 
+}
+
+.info-detallada-wrapper {
+  overflow: hidden;
+  transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.info-detallada-wrapper.expandido {
+  max-height: 150px; /* Ajusta según el contenido */
+  opacity: 1;
+}
+
+.info-detallada-wrapper.colapsado {
+  max-height: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.navegacion-semestres {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 1rem;
+  width: 100%;
+
+}
+
+.boton-flecha {
+  background-color: #00A9A3;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  min-width: 48px;
+}
+
+.boton-flecha:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.semestre-central {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+  text-align: center;
+  flex: 1;
+}
